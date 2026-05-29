@@ -1,0 +1,13 @@
+{
+  "name": "6crickets-camera-coverage-problem",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "test": "ts-node camera-coverage.test.ts"
+  },
+  "devDependencies": {
+    "ts-node": "^11.0.0",
+    "typescript": "^5.5.0"
+  }
+}
